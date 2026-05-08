@@ -9,7 +9,7 @@ Gem::Specification.new do |spec|
   spec.summary = "GitHub desktop notifications for Linux"
   spec.homepage = "https://github.com/ajangir/prnot"
   spec.license = "MIT"
-  spec.required_ruby_version = ">= 3.4.0"
+  spec.required_ruby_version = ">= 3.2.0"
 
   spec.files = Dir["lib/**/*.rb", "bin/*", "LICENSE"]
   spec.bindir = "bin"
