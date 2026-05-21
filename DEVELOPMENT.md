@@ -16,7 +16,7 @@ bundle install
 ## Running locally
 
 ```bash
-bundle exec ./bin/prnot deamon
+bundle exec ./bin/prnot daemon
 ```
 
 ## Project structure
